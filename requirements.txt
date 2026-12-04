@@ -1,0 +1,16 @@
+torch
+transformers
+datasets
+accelerate
+peft
+sentence-transformers
+faiss-cpu
+gensim
+emoji
+gradio
+huggingface_hub
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
